@@ -59,9 +59,9 @@ int main(void)
             }
             else
             {
-                printf("Result: %.2f\n", divide((double)numb_a, (double)numb_b));
+                printf("Result: %.2f\n", divide(numb_a, numb_b));
             }
-        }
+        } 
         else
         {
             printf("invalid operation\n");
