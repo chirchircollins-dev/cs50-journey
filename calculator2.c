@@ -1,4 +1,25 @@
 #include<stdio.h>
+
+int add(int a, int b)
+{
+    return a + b;
+}
+
+int subtract(int a, int b)
+{
+    return a - b;
+}
+
+int multiply(int a, int b)
+{
+    return a * b;
+}
+
+double divide(double a, double b)
+{
+    return a / b;
+}
+
 int main(void)
 {
     char again = 'y';
@@ -20,15 +41,15 @@ int main(void)
 
         if (user_operation == '+')
         {
-            printf("Result: %d\n", numb_a + numb_b);
+            printf("Result: %d\n", add(numb_a, numb_b));
         }
         else if (user_operation == '-')
         {
-            printf("Result: %d\n", numb_a - numb_b);
+            printf("Result: %d\n", subtract(numb_a, numb_b));
         }
         else if (user_operation == '*')
         {
-            printf("Result: %d\n", numb_a * numb_b);
+            printf("Result: %d\n", multiply(numb_a, numb_b));
         }
         else if (user_operation == '/')
         {
@@ -38,7 +59,7 @@ int main(void)
             }
             else
             {
-                printf("Result: %.2f\n", (float)numb_a / (float)numb_b);
+                printf("Result: %.2f\n", divide((double)numb_a, (double)numb_b));
             }
         }
         else
