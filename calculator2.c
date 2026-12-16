@@ -39,20 +39,24 @@ int main(void)
         printf("input the operation: ");
         scanf( " %c", &user_operation);
 
-        if (user_operation == '+')
+        switch(user_operation)
         {
+            case '+':
+
             printf("Result: %d\n", add(numb_a, numb_b));
-        }
-        else if (user_operation == '-')
-        {
+
+            break;
+
+            case '-':
+            
             printf("Result: %d\n", subtract(numb_a, numb_b));
-        }
-        else if (user_operation == '*')
-        {
+            break;
+
+            case '*':
             printf("Result: %d\n", multiply(numb_a, numb_b));
-        }
-        else if (user_operation == '/')
-        {
+            break;
+
+            case '/':
             if (numb_b == 0)
             {
                 printf("Give a number other than zero\n");
@@ -61,11 +65,17 @@ int main(void)
             {
                 printf("Result: %.2f\n", divide(numb_a, numb_b));
             }
-        } 
-        else
-        {
-            printf("invalid operation\n");
+            break;
+
+            default:
+            printf("Invalid operation\n");
+            break;
+
+
+
         }
+        
+        
 
         printf("calculate again: 'y' or 'n': " );
         scanf(" %c", &again);
