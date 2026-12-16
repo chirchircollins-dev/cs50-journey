@@ -30,9 +30,19 @@ int main(void)
         int numb_b;
 
         printf("Input the first number: ");
-        scanf("%d", &numb_a);
+        int count = scanf("%d", &numb_a);
+        if (count != 1)
+        {
+            printf("Please input a number\n");
+            break;
+        }
         printf("Input the second number: ");
-        scanf("%d", &numb_b);
+        int count2 = scanf("%d", &numb_b);
+        if (count2 != 1)
+        {
+            printf("Please input a number\n");
+            break;
+        }
 
         char user_operation;
         printf("Operations, +, -, *, /\n");
