@@ -22,9 +22,9 @@ double divide(double a, double b)
 
 int main(void)
 {
-    char again = 'y';
+    char again;
 
-    while(again == 'y')
+    do
     {
         int numb_a;
         int numb_b;
@@ -71,6 +71,7 @@ int main(void)
         scanf(" %c", &again);
         
     }
+    while(again == 'y');
 
     return 0;
 
