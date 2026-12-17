@@ -33,15 +33,35 @@ int main(void)
         int count = scanf("%d", &numb_a);
         if (count != 1)
         {
-            printf("Please input a number\n");
-            break;
+            char first_char;
+            scanf(" %c", &first_char);
+
+            if (first_char == 'q')
+            {
+                break;
+            }
+            else
+            {
+                printf("Please Input a number\n");
+                break;
+            }
         }
         printf("Input the second number: ");
         int count2 = scanf("%d", &numb_b);
         if (count2 != 1)
         {
-            printf("Please input a number\n");
-            break;
+            char second_char;
+            scanf(" %c", &second_char);
+
+            if (second_char == 'q')
+            {
+                break;
+            }
+            else
+            {
+                printf("Please Input a number\n");
+                break;
+            }
         }
 
         char user_operation;
