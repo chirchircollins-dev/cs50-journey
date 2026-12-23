@@ -15,3 +15,5 @@ int main(void)
 
     return 0;
 }
+
+// WHY: arr holds the address of the first box, so arr[0] = 99 writes into the real box in main, not a copy.
