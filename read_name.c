@@ -8,7 +8,8 @@ int main(void)
     printf("Name: ");
 
     // No &: the array name already hands over the first box's address.
-    scanf("%s", name);
+    // %9s stores at most 9 chars, leaving a box for '\0'.
+    scanf("%9s", name);
 
     printf("Hi %s\n", name);
 
