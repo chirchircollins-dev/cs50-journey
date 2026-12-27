@@ -1,24 +1,25 @@
+// Counts a string's letters inside a function, with no size parameter.
 #include <stdio.h>
 
+// s receives the address of the first box, not a copy of the letters.
 int length(char s[])
 {
     int i = 0;
 
-    while (s[i] != ____)
+    // The '\0' end marker says where to stop.
+    while (s[i] != '\0')
     {
         i++;
     }
 
-    return ____;
+    return i;
 }
 
 int main(void)
 {
     char fruit[7] = "banana";
 
-    printf("%d\n", length(____));
+    printf("%d\n", length(fruit));
 
-    // what gets handed to length:
-    // why no size parameter:
     return 0;
 }
